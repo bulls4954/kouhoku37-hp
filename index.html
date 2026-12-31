@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>岡北中学校 第37期 同窓会（デモ）</title>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&amp;family=Zen+Maru+Gothic:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0;background:#F1E8D4}
+a{color:#7A3A2A}a:hover{color:#4E2418}
+html{scroll-behavior:smooth}
+@keyframes sakuraFall{0%{transform:translate(0,-40px) rotate(0deg);opacity:0}10%{opacity:0.95}90%{opacity:0.9}100%{transform:translate(-140px,680px) rotate(540deg);opacity:0}}
+.petal{position:absolute;top:0;height:auto;pointer-events:none;z-index:3;animation-name:sakuraFall;animation-timing-function:linear;animation-iteration-count:infinite}
+@media (prefers-reduced-motion:reduce){.petal{animation:none;opacity:0.6}}
+@container (max-width:600px){.bb-board{padding:24px 20px 20px !important;border-width:10px !important}.bb-emblem{width:56px !important;margin:0 0 6px 10px !important}.bb-title{font-size:30px !important}.bb-text{font-size:15px !important}.album-cover{display:none}}
+</style>
+
+<style>
+.lb{display:none;position:fixed;inset:0;z-index:1000;background:rgba(30,24,18,0.9);align-items:center;justify-content:center;padding:64px 16px 40px;box-sizing:border-box}
+.lb:target{display:flex}
+.lb-bg{position:absolute;inset:0}
+.lb-fig{position:relative;margin:0;max-width:min(960px,100%);background:#FFFDF7;padding:10px 10px 12px;box-shadow:0 8px 30px rgba(0,0,0,0.4);box-sizing:border-box}
+.lb-fig img{display:block;max-width:100%;max-height:calc(100vh - 170px);width:auto;height:auto;margin:0 auto}
+.lb-fig figcaption{margin-top:8px;text-align:center;font-family:'Klee One',serif;font-size:15px;color:#3A2E22}
+.lb-no{font-size:12px;color:#8A7A64;margin-left:8px}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;background:rgba(255,253,247,0.92);color:#3A2E22;font-size:26px;line-height:1;display:flex;align-items:center;justify-content:center;text-decoration:none;z-index:2}
+.lb-prev{left:10px}.lb-next{right:10px}
+.lb-close{position:absolute;top:10px;right:16px;color:#FFFDF7;font-size:36px;line-height:1;text-decoration:none;z-index:2}
+.lb-nav:hover,.lb-close:hover{color:#9C3B2E}
+.thumb{display:block;width:104px;flex:0 0 auto;background:#FFFDF7;padding:5px;box-shadow:0 2px 6px rgba(58,46,34,0.22);transition:transform .15s}
+.thumb:hover{transform:translateY(-3px)}
+.thumb img{display:block;width:104px;height:104px;object-fit:cover}
+@media (max-width:600px){.thumb{width:84px}.thumb img{width:84px;height:84px}}
+</style>
+</head>
+<body>
+
+<div style="container-type:inline-size;font-family:'Zen Maru Gothic',sans-serif;color:#3A2E22;line-height:1.85;background:#F1E8D4">
+
+<header style="border-bottom:3px double #A89272;background:#F1E8D4">
+<div style="max-width:1160px;margin:0 auto;padding:12px 24px;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justify-content:space-between">
+<div style="display:flex;align-items:center;gap:12px">
+<img src="assets/img/c1da8906de.png" alt="岡北中学校 校章" style="width:46px;height:auto;mix-blend-mode:multiply">
+<div style="line-height:1.3"><div style="font-size:12px;color:#6E5E4A">岡山市立岡北中学校</div><div style="font-family:'Klee One',serif;font-weight:600;font-size:20px">第37期 同窓会</div></div>
+</div>
+<nav aria-label="時間割" style="display:flex;flex-wrap:wrap;border:1px solid #A89272;background:#FBF6EA">
+<a href="#kanji" style="text-decoration:none;color:#3A2E22;padding:4px 14px;border-right:1px solid #CDBB98;text-align:center;line-height:1.3"><div style="font-size:11px;color:#6E5E4A">1限</div><div style="font-size:14px;font-weight:500">幹事紹介</div></a>
+<a href="#katsudo" style="text-decoration:none;color:#3A2E22;padding:4px 14px;border-right:1px solid #CDBB98;text-align:center;line-height:1.3"><div style="font-size:11px;color:#6E5E4A">2限</div><div style="font-size:14px;font-weight:500">活動報告</div></a>
+<a href="#insta" style="text-decoration:none;color:#3A2E22;padding:4px 14px;border-right:1px solid #CDBB98;text-align:center;line-height:1.3"><div style="font-size:11px;color:#6E5E4A">3限</div><div style="font-size:14px;font-weight:500">写真部</div></a>
+<a href="#meibo" style="text-decoration:none;color:#FBF6EA;background:#9C3B2E;padding:4px 14px;border-right:1px solid #CDBB98;text-align:center;line-height:1.3"><div style="font-size:11px">4限</div><div style="font-size:14px;font-weight:700">名簿登録</div></a>
+<a href="#news" style="text-decoration:none;color:#3A2E22;padding:4px 14px;border-right:1px solid #CDBB98;text-align:center;line-height:1.3"><div style="font-size:11px;color:#6E5E4A">帰りの会</div><div style="font-size:14px;font-weight:500">お知らせ</div></a>
+<a href="#contact" style="text-decoration:none;color:#3A2E22;padding:4px 14px;text-align:center;line-height:1.3"><div style="font-size:11px;color:#6E5E4A">職員室</div><div style="font-size:14px;font-weight:500">問い合わせ</div></a>
+</nav>
+</div>
+</header>
+
+<section id="home" style="padding:56px 24px 40px;position:relative;overflow:hidden">
+<img src="assets/img/5f23686a2c.svg" alt="" style="position:absolute;top:-24px;right:-40px;width:min(440px,42%);height:auto;pointer-events:none;z-index:2">
+
+<img class="petal" src="assets/img/007124fe2b.svg" alt="" style="left:4%;width:18px;animation-duration:9s;animation-delay:0s">
+
+<img class="petal" src="assets/img/007124fe2b.svg" alt="" style="left:14%;width:14px;animation-duration:11s;animation-delay:3s">
+
+<img class="petal" src="assets/img/007124fe2b.svg" alt="" style="left:26%;width:20px;animation-duration:10s;animation-delay:6s">
+
+<img class="petal" src="assets/img/007124fe2b.svg" alt="" style="left:38%;width:12px;animation-duration:12s;animation-delay:1.5s">
+
+<img class="petal" src="assets/img/007124fe2b.svg" alt="" style="left:50%;width:16px;animation-duration:9.5s;animation-delay:4.5s">
+
+<img class="petal" src="assets/img/007124fe2b.svg" alt="" style="left:62%;width:22px;animation-duration:11s;animation-delay:2s">
+
+<img class="petal" src="assets/img/007124fe2b.svg" alt="" style="left:72%;width:13px;animation-duration:10s;animation-delay:7s">
+
+<img class="petal" src="assets/img/007124fe2b.svg" alt="" style="left:82%;width:18px;animation-duration:12s;animation-delay:0.8s">
+
+<img class="petal" src="assets/img/007124fe2b.svg" alt="" style="left:92%;width:15px;animation-duration:9s;animation-delay:5s">
+
+<img class="petal" src="assets/img/007124fe2b.svg" alt="" style="left:98%;width:11px;animation-duration:13s;animation-delay:3.5s">
+
+<div style="max-width:1160px;margin:0 auto;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<div style="flex:999 1 560px;min-width:0">
+<div class="bb-board" style="background:#2E4A3B;border:14px solid #7A5634;border-radius:6px;padding:40px 44px 28px;color:#F4F1E6;box-shadow:inset 0 0 60px rgba(0,0,0,0.35)">
+<img class="bb-emblem" src="assets/img/c1da8906de.png" alt="" style="float:right;width:110px;height:auto;margin:0 0 12px 20px;filter:invert(1);mix-blend-mode:screen;opacity:0.85">
+<div style="font-family:'Klee One',serif;font-size:16px;color:#F2DC8B">昭和61年3月 卒業　A組〜H組</div>
+<h1 class="bb-title" style="margin:10px 0 6px;font-family:'Klee One',serif;font-weight:600;font-size:46px;line-height:1.4">あの頃の続きを、<br>もう一度みんなで。</h1>
+<div style="font-family:'Klee One',serif;font-size:20px;margin-bottom:20px">岡山市立岡北中学校　第37期 同窓会</div>
+<p class="bb-text" style="margin:0 0 28px;font-family:'Klee One',serif;font-size:17px;line-height:2">昭和61年の春、岡北中の校門を巣立ってから、まもなく40年。<br>休み時間のたわいない話、部活の帰り道、卒業式の日の寄せ書き。<br>あの頃の仲間に、もう一度会いませんか。<br><span style="color:#F2DC8B">A組からH組まで、37期みんなで集まる同窓会を準備しています。</span><br>まずは名簿づくりから。あなたの「はい」の返事を待っています。</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+<a href="#meibo" style="background:#F4F1E6;color:#2E4A3B;text-decoration:none;font-weight:700;padding:12px 30px;border-radius:4px">名簿に名前を書く</a>
+<a href="#insta" style="color:#F2B8B0;font-family:'Klee One',serif;font-size:16px">写真部（Instagram）も見てね →</a>
+</div>
+<div style="margin-top:28px;display:flex;justify-content:flex-end;align-items:center;gap:10px">
+<span style="font-family:'Klee One',serif;font-size:15px;margin-right:auto">日直　幹事一同</span>
+<div style="width:44px;height:8px;background:#F4F1E6;border-radius:3px"></div>
+<div style="width:28px;height:8px;background:#F2DC8B;border-radius:3px"></div>
+<div style="width:36px;height:8px;background:#F2B8B0;border-radius:3px"></div>
+</div>
+</div>
+<div style="height:14px;background:#5E4128;margin:0 18px;border-radius:0 0 4px 4px"></div>
+</div>
+<div style="flex:1 1 320px;min-width:0;display:flex;justify-content:center">
+<div style="position:relative;background:#FFFDF7;padding:14px 14px 48px;box-shadow:0 6px 18px rgba(58,46,34,0.25);transform:rotate(3deg);width:100%;max-width:380px;box-sizing:border-box">
+<div style="position:absolute;top:-12px;left:50%;margin-left:-40px;width:80px;height:24px;background:rgba(232,214,160,0.85)"></div>
+<div style="position:relative">
+<img src="assets/img/26e71dc70d.jpg" alt="当時の岡北中学校の校舎（卒業アルバムより）" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover">
+<div style="position:absolute;right:10px;top:8px;font-family:monospace;font-weight:700;font-size:18px;color:#FF8A2A;letter-spacing:0.08em">’86 3</div>
+</div>
+<div style="position:absolute;bottom:12px;left:0;right:0;text-align:center;font-family:'Klee One',serif;font-size:16px">あの頃の岡北中</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding:8px 24px 32px">
+<div style="max-width:1000px;margin:0 auto;position:relative;background:#FFFEF9;border:1px solid #D8CBAE;padding:28px 36px 24px;transform:rotate(-0.6deg);box-shadow:0 3px 10px rgba(58,46,34,0.15)">
+<div style="position:absolute;top:10px;left:18px;width:14px;height:14px;border-radius:50%;background:#C0392B;box-shadow:0 2px 2px rgba(0,0,0,0.3)"></div>
+<div style="position:absolute;top:10px;right:18px;width:14px;height:14px;border-radius:50%;background:#2E6DB4;box-shadow:0 2px 2px rgba(0,0,0,0.3)"></div>
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;border-bottom:2px solid #3A2E22;padding-bottom:6px;margin-bottom:14px">
+<div style="font-family:'Klee One',serif;font-weight:600;font-size:24px">学級通信「さくら」</div>
+<div style="font-size:13px;color:#6E5E4A">第1号　発行：37期 同窓会幹事一同</div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px 40px">
+<div style="flex:1 1 200px"><div style="font-size:13px;color:#6E5E4A">開催日</div><div style="font-family:'Klee One',serif;font-weight:600;font-size:20px">決まり次第お知らせ</div></div>
+<div style="flex:1 1 200px"><div style="font-size:13px;color:#6E5E4A">会場</div><div style="font-family:'Klee One',serif;font-weight:600;font-size:20px">岡山市内（予定）</div></div>
+<div style="flex:1 1 200px"><div style="font-size:13px;color:#6E5E4A">名簿登録</div><div style="font-family:'Klee One',serif;font-weight:600;font-size:20px;color:#9C3B2E">受付中！</div></div>
+</div>
+</div>
+</section>
+
+<section id="kanji" style="padding:72px 24px">
+<div style="max-width:1160px;margin:0 auto">
+<div style="font-size:13px;letter-spacing:0.25em;color:#6E5E4A"><img src="assets/img/007124fe2b.svg" alt="" style="width:12px;height:auto;vertical-align:-1px;margin-right:6px">1時間目　自己紹介</div>
+<h2 style="margin:0 0 8px;font-family:'Klee One',serif;font-weight:600;font-size:34px;border-bottom:2px dashed #A89272;display:inline-block;padding-bottom:4px">幹事紹介</h2>
+<p style="margin:8px 0 32px;color:#6E5E4A">同窓会の準備を進めている幹事15名です。卒業アルバムの顔と、今の顔を並べました。</p>
+<div style="position:relative;background:#FFFDF7;border:1px solid #D8CBAE;box-shadow:0 4px 16px rgba(58,46,34,0.12);padding:36px 32px 40px">
+<img src="assets/img/5f23686a2c.svg" alt="" style="position:absolute;top:-56px;left:-36px;width:220px;height:auto;transform:scaleX(-1);pointer-events:none">
+<div class="album-cover" style="position:absolute;top:-70px;right:-12px;width:112px;transform:rotate(5deg);z-index:1"><div style="position:absolute;top:-8px;left:50%;margin-left:-26px;width:52px;height:16px;background:rgba(232,214,160,0.85)"></div><img src="assets/img/366ce0d1bf.jpg" alt="37期の卒業アルバムの表紙" style="display:block;width:100%;height:auto;box-shadow:0 6px 14px rgba(58,46,34,0.35)"></div>
+<div style="text-align:center;font-family:'Klee One',serif;font-size:18px;color:#6E5E4A;margin-bottom:28px">― 37期 幹事一同 ―<br><span style="font-size:14px">桜の季節に卒業した、あの日のままの顔と、いまの顔。</span></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:36px 24px">
+
+<div style="text-align:center">
+<div style="position:relative;margin:0 auto;max-width:180px">
+<img src="assets/img/7937831a24.jpg" alt="川上 良子さんの卒業アルバムの写真" style="display:block;width:100%;aspect-ratio:5/6;object-fit:cover;border:1px solid #CDBB98">
+<div style="position:absolute;right:-10px;bottom:-14px;text-align:center">
+<img src="assets/img/19c28ea00f.jpg" alt="川上 良子さんの今の写真" style="display:block;width:66px;height:66px;object-fit:cover;border-radius:50%;border:3px solid #FFFDF7;box-shadow:0 2px 6px rgba(58,46,34,0.3)">
+<div style="font-size:11px;font-weight:700;color:#9C3B2E;line-height:1.4">いま</div>
+</div>
+</div>
+<div style="margin-top:14px;font-family:'Klee One',serif;font-weight:600;font-size:20px;line-height:1.4">川上 良子</div>
+<div style="font-size:12px;color:#6E5E4A">旧姓：山田　G組</div>
+<div style="font-size:12px;color:#9C3B2E;font-weight:700">幹事</div>
+<p style="margin:4px 0 0;font-family:'Klee One',serif;font-size:14px;line-height:1.6;white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty">大好きだった​岡北学区で​子育てを​ほぼ​終えました☺️​母として​母校に​行き、​校歌を​自慢げに​歌っていました。​同窓生の​皆様と​一緒に​校歌を​また​歌いたいです。</p>
+</div>
+
+<div style="text-align:center">
+<div style="position:relative;margin:0 auto;max-width:180px">
+<img src="assets/img/51a8d5159d.jpg" alt="渡邊 暁子さんの卒業アルバムの写真" style="display:block;width:100%;aspect-ratio:5/6;object-fit:cover;border:1px solid #CDBB98">
+<div style="position:absolute;right:-10px;bottom:-14px;text-align:center">
+<img src="assets/img/f1866d740b.jpg" alt="渡邊 暁子さんの今の写真" style="display:block;width:66px;height:66px;object-fit:cover;border-radius:50%;border:3px solid #FFFDF7;box-shadow:0 2px 6px rgba(58,46,34,0.3)">
+<div style="font-size:11px;font-weight:700;color:#9C3B2E;line-height:1.4">いま</div>
+</div>
+</div>
+<div style="margin-top:14px;font-family:'Klee One',serif;font-weight:600;font-size:20px;line-height:1.4">渡邊 暁子</div>
+<div style="font-size:12px;color:#6E5E4A">旧姓：林　A組</div>
+<div style="font-size:12px;color:#9C3B2E;font-weight:700">幹事</div>
+<p style="margin:4px 0 0;font-family:'Klee One',serif;font-size:14px;line-height:1.6;white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty">５６歳に​なった​今も、​岡北中に​縁がある​生活を​しています。​皆様に​お会いできるのを​楽しみに​しています。</p>
+</div>
+
+<div style="text-align:center">
+<div style="position:relative;margin:0 auto;max-width:180px">
+<img src="assets/img/86d4cd0292.jpg" alt="小椋 恭子さんの卒業アルバムの写真" style="display:block;width:100%;aspect-ratio:5/6;object-fit:cover;border:1px solid #CDBB98">
+<div style="position:absolute;right:-10px;bottom:-14px;text-align:center">
+<img src="assets/img/26f7332957.jpg" alt="小椋 恭子さんの今の写真" style="display:block;width:66px;height:66px;object-fit:cover;border-radius:50%;border:3px solid #FFFDF7;box-shadow:0 2px 6px rgba(58,46,34,0.3)">
+<div style="font-size:11px;font-weight:700;color:#9C3B2E;line-height:1.4">いま</div>
+</div>
+</div>
+<div style="margin-top:14px;font-family:'Klee One',serif;font-weight:600;font-size:20px;line-height:1.4">小椋 恭子</div>
+<div style="font-size:12px;color:#6E5E4A">B組</div>
+<div style="font-size:12px;color:#9C3B2E;font-weight:700">幹事</div>
+<p style="margin:4px 0 0;font-family:'Klee One',serif;font-size:14px;line-height:1.6;white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty">赤磐市で​焼肉店と​焼菓子店を​やってます。</p>
+</div>
+
+<div style="text-align:center">
+<div style="position:relative;margin:0 auto;max-width:180px">
+<img src="assets/img/2e4c2fdb91.jpg" alt="森本 嘉代さんの卒業アルバムの写真" style="display:block;width:100%;aspect-ratio:5/6;object-fit:cover;border:1px solid #CDBB98">
+<div style="position:absolute;right:-10px;bottom:-14px;text-align:center">
+<img src="assets/img/aae7f41460.jpg" alt="森本 嘉代さんの今の写真" style="display:block;width:66px;height:66px;object-fit:cover;border-radius:50%;border:3px solid #FFFDF7;box-shadow:0 2px 6px rgba(58,46,34,0.3)">
+<div style="font-size:11px;font-weight:700;color:#9C3B2E;line-height:1.4">いま</div>
+</div>
+</div>
+<div style="margin-top:14px;font-family:'Klee One',serif;font-weight:600;font-size:20px;line-height:1.4">森本 嘉代</div>
+<div style="font-size:12px;color:#6E5E4A">E組</div>
+<div style="font-size:12px;color:#9C3B2E;font-weight:700">幹事</div>
+<p style="margin:4px 0 0;font-family:'Klee One',serif;font-size:14px;line-height:1.6;white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty">終の住処を​求めて…​30年ぶりに​「晴れの国、​岡山」に​戻ってきました！</p>
+</div>
+
+<div style="text-align:center">
+<div style="position:relative;margin:0 auto;max-width:180px">
+<img src="assets/img/a201b03295.jpg" alt="寺門 博良さんの卒業アルバムの写真" style="display:block;width:100%;aspect-ratio:5/6;object-fit:cover;border:1px solid #CDBB98">
+<div style="position:absolute;right:-10px;bottom:-14px;text-align:center">
+<img src="assets/img/9887bfec88.jpg" alt="寺門 博良さんの今の写真" style="display:block;width:66px;height:66px;object-fit:cover;border-radius:50%;border:3px solid #FFFDF7;box-shadow:0 2px 6px rgba(58,46,34,0.3)">
+<div style="font-size:11px;font-weight:700;color:#9C3B2E;line-height:1.4">いま</div>
+</div>
+</div>
+<div style="margin-top:14px;font-family:'Klee One',serif;font-weight:600;font-size:20px;line-height:1.4">寺門 博良</div>
+<div style="font-size:12px;color:#6E5E4A">D組</div>
+<div style="font-size:12px;color:#9C3B2E;font-weight:700">幹事</div>
+<p style="margin:4px 0 0;font-family:'Klee One',serif;font-size:14px;line-height:1.6;white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty">沢山の​同級生に​会えるのを​楽しみに​しています。</p>
+</div>
+
+<div style="text-align:center">
+<div style="position:relative;margin:0 auto;max-width:180px">
+<img src="assets/img/c263238c2e.jpg" alt="勝山 泰男さんの卒業アルバムの写真" style="display:block;width:100%;aspect-ratio:5/6;object-fit:cover;border:1px solid #CDBB98">
+<div style="position:absolute;right:-10px;bottom:-14px;text-align:center">
+<img src="assets/img/814ba37553.jpg" alt="勝山 泰男さんの今の写真" style="display:block;width:66px;height:66px;object-fit:cover;border-radius:50%;border:3px solid #FFFDF7;box-shadow:0 2px 6px rgba(58,46,34,0.3)">
+<div style="font-size:11px;font-weight:700;color:#9C3B2E;line-height:1.4">いま</div>
+</div>
+</div>
+<div style="margin-top:14px;font-family:'Klee One',serif;font-weight:600;font-size:20px;line-height:1.4">勝山 泰男</div>
+<div style="font-size:12px;color:#6E5E4A">B組</div>
+<div style="font-size:12px;color:#9C3B2E;font-weight:700">幹事</div>
+<p style="margin:4px 0 0;font-family:'Klee One',serif;font-size:14px;line-height:1.6;white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty">現在、​岡山で​元気に​働いてます。​ひさしぶりに​皆に​会えるのを​楽しみに​してるよ。</p>
+</div>
+
+<div style="text-align:center">
+<div style="position:relative;margin:0 auto;max-width:180px">
+<img src="assets/img/03e7d4ba9e.jpg" alt="今城 格さんの卒業アルバムの写真" style="display:block;width:100%;aspect-ratio:5/6;object-fit:cover;border:1px solid #CDBB98">
+<div style="position:absolute;right:-10px;bottom:-14px;text-align:center">
+<img src="assets/img/d63a670cd0.jpg" alt="今城 格さんの今の写真" style="display:block;width:66px;height:66px;object-fit:cover;border-radius:50%;border:3px solid #FFFDF7;box-shadow:0 2px 6px rgba(58,46,34,0.3)">
+<div style="font-size:11px;font-weight:700;color:#9C3B2E;line-height:1.4">いま</div>
+</div>
+</div>
+<div style="margin-top:14px;font-family:'Klee One',serif;font-weight:600;font-size:20px;line-height:1.4">今城 格</div>
+<div style="font-size:12px;color:#6E5E4A">F組</div>
+<div style="font-size:12px;color:#9C3B2E;font-weight:700">幹事</div>
+<p style="margin:4px 0 0;font-family:'Klee One',serif;font-size:14px;line-height:1.6;white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty">岡山マラソン​完走しました。​8回目！​まだ​5時間​切れませんorz</p>
+</div>
+
+<div style="text-align:center">
+<div style="position:relative;margin:0 auto;max-width:180px">
+<img src="assets/img/dda339e3e8.jpg" alt="河原 大介さんの卒業アルバムの写真" style="display:block;width:100%;aspect-ratio:5/6;object-fit:cover;border:1px solid #CDBB98">
+<div style="position:absolute;right:-10px;bottom:-14px;text-align:center">
+<img src="assets/img/6f0aac4c39.jpg" alt="河原 大介さんの今の写真" style="display:block;width:66px;height:66px;object-fit:cover;border-radius:50%;border:3px solid #FFFDF7;box-shadow:0 2px 6px rgba(58,46,34,0.3)">
+<div style="font-size:11px;font-weight:700;color:#9C3B2E;line-height:1.4">いま</div>
+</div>
+</div>
+<div style="margin-top:14px;font-family:'Klee One',serif;font-weight:600;font-size:20px;line-height:1.4">河原 大介</div>
+<div style="font-size:12px;color:#6E5E4A">H組</div>
+<div style="font-size:12px;color:#9C3B2E;font-weight:700">幹事</div>
+<p style="margin:4px 0 0;font-family:'Klee One',serif;font-size:14px;line-height:1.6;white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty">中区で​不動産業を​生業と​しています。</p>
+</div>
+
+<div style="text-align:center">
+<div style="position:relative;margin:0 auto;max-width:180px">
+<img src="assets/img/7dafd47626.jpg" alt="赤枝 博明さんの卒業アルバムの写真" style="display:block;width:100%;aspect-ratio:5/6;object-fit:cover;border:1px solid #CDBB98">
+<div style="position:absolute;right:-10px;bottom:-14px;text-align:center">
+<img src="assets/img/e9f044d4aa.jpg" alt="赤枝 博明さんの今の写真" style="display:block;width:66px;height:66px;object-fit:cover;border-radius:50%;border:3px solid #FFFDF7;box-shadow:0 2px 6px rgba(58,46,34,0.3)">
+<div style="font-size:11px;font-weight:700;color:#9C3B2E;line-height:1.4">いま</div>
+</div>
+</div>
+<div style="margin-top:14px;font-family:'Klee One',serif;font-weight:600;font-size:20px;line-height:1.4">赤枝 博明</div>
+<div style="font-size:12px;color:#6E5E4A">F組</div>
+<div style="font-size:12px;color:#9C3B2E;font-weight:700">幹事</div>
+<p style="margin:4px 0 0;font-family:'Klee One',serif;font-size:14px;line-height:1.6;white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty">今も​地元に​います。​見掛けたら​気軽に​声を​かけてください。
+大同窓会が​実現することを​楽しみに​しています！</p>
+</div>
+
+<div style="text-align:center">
+<div style="position:relative;margin:0 auto;max-width:180px">
+<img src="assets/img/cbf3d192f2.jpg" alt="小椋 統之さんの卒業アルバムの写真" style="display:block;width:100%;aspect-ratio:5/6;object-fit:cover;border:1px solid #CDBB98">
+<div style="position:absolute;right:-10px;bottom:-14px;text-align:center">
+<img src="assets/img/94674a3ca5.jpg" alt="小椋 統之さんの今の写真" style="display:block;width:66px;height:66px;object-fit:cover;border-radius:50%;border:3px solid #FFFDF7;box-shadow:0 2px 6px rgba(58,46,34,0.3)">
+<div style="font-size:11px;font-weight:700;color:#9C3B2E;line-height:1.4">いま</div>
+</div>
+</div>
+<div style="margin-top:14px;font-family:'Klee One',serif;font-weight:600;font-size:20px;line-height:1.4">小椋 統之</div>
+<div style="font-size:12px;color:#6E5E4A">D組</div>
+<div style="font-size:12px;color:#9C3B2E;font-weight:700">幹事</div>
+<p style="margin:4px 0 0;font-family:'Klee One',serif;font-size:14px;line-height:1.6;white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty">現在は、​岡山市内で​飲食店の​経営などを​しています。​中学以来、​会えてない​同級生に​会えるのを​楽しみに​しています。</p>
+</div>
+
+<div style="text-align:center">
+<div style="position:relative;margin:0 auto;max-width:180px">
+<img src="assets/img/f11944db18.jpg" alt="福田 健二さんの卒業アルバムの写真" style="display:block;width:100%;aspect-ratio:5/6;object-fit:cover;border:1px solid #CDBB98">
+<div style="position:absolute;right:-10px;bottom:-14px;text-align:center">
+<img src="assets/img/a248f92c0d.jpg" alt="福田 健二さんの今の写真" style="display:block;width:66px;height:66px;object-fit:cover;border-radius:50%;border:3px solid #FFFDF7;box-shadow:0 2px 6px rgba(58,46,34,0.3)">
+<div style="font-size:11px;font-weight:700;color:#9C3B2E;line-height:1.4">いま</div>
+</div>
+</div>
+<div style="margin-top:14px;font-family:'Klee One',serif;font-weight:600;font-size:20px;line-height:1.4">福田 健二</div>
+<div style="font-size:12px;color:#6E5E4A">C組</div>
+<div style="font-size:12px;color:#9C3B2E;font-weight:700">幹事</div>
+<p style="margin:4px 0 0;font-family:'Klee One',serif;font-size:14px;line-height:1.6;white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty">[ひとこと・近況]</p>
+</div>
+
+<div style="text-align:center">
+<div style="position:relative;margin:0 auto;max-width:180px">
+<img src="assets/img/1105e4f5cd.jpg" alt="田中 宏明さんの卒業アルバムの写真" style="display:block;width:100%;aspect-ratio:5/6;object-fit:cover;border:1px solid #CDBB98">
+<div style="position:absolute;right:-10px;bottom:-14px;text-align:center">
+<img src="assets/img/46cb5638aa.jpg" alt="田中 宏明さんの今の写真" style="display:block;width:66px;height:66px;object-fit:cover;border-radius:50%;border:3px solid #FFFDF7;box-shadow:0 2px 6px rgba(58,46,34,0.3)">
+<div style="font-size:11px;font-weight:700;color:#9C3B2E;line-height:1.4">いま</div>
+</div>
+</div>
+<div style="margin-top:14px;font-family:'Klee One',serif;font-weight:600;font-size:20px;line-height:1.4">田中 宏明</div>
+<div style="font-size:12px;color:#6E5E4A">H組</div>
+<div style="font-size:12px;color:#9C3B2E;font-weight:700">幹事</div>
+<p style="margin:4px 0 0;font-family:'Klee One',serif;font-size:14px;line-height:1.6;white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty">今も​岡北学区に​住んでます。​三年まで​ずっと​一番前​ならえでした。</p>
+</div>
+
+<div style="text-align:center">
+<div style="position:relative;margin:0 auto;max-width:180px">
+<img src="assets/img/84eda2bcec.jpg" alt="古谷野 智さんの卒業アルバムの写真" style="display:block;width:100%;aspect-ratio:5/6;object-fit:cover;border:1px solid #CDBB98">
+<div style="position:absolute;right:-10px;bottom:-14px;text-align:center">
+<img src="assets/img/19ae20fa1d.jpg" alt="古谷野 智さんの今の写真" style="display:block;width:66px;height:66px;object-fit:cover;border-radius:50%;border:3px solid #FFFDF7;box-shadow:0 2px 6px rgba(58,46,34,0.3)">
+<div style="font-size:11px;font-weight:700;color:#9C3B2E;line-height:1.4">いま</div>
+</div>
+</div>
+<div style="margin-top:14px;font-family:'Klee One',serif;font-weight:600;font-size:20px;line-height:1.4">古谷野 智</div>
+<div style="font-size:12px;color:#6E5E4A">A組</div>
+<div style="font-size:12px;color:#9C3B2E;font-weight:700">幹事</div>
+<p style="margin:4px 0 0;font-family:'Klee One',serif;font-size:14px;line-height:1.6;white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty">[ひとこと・近況]</p>
+</div>
+
+<div style="text-align:center">
+<div style="position:relative;margin:0 auto;max-width:180px">
+<img src="assets/img/695fad7313.jpg" alt="大野 達也さんの卒業アルバムの写真" style="display:block;width:100%;aspect-ratio:5/6;object-fit:cover;border:1px solid #CDBB98">
+<div style="position:absolute;right:-10px;bottom:-14px;text-align:center">
+<img src="assets/img/73b4ea7e04.jpg" alt="大野 達也さんの今の写真" style="display:block;width:66px;height:66px;object-fit:cover;border-radius:50%;border:3px solid #FFFDF7;box-shadow:0 2px 6px rgba(58,46,34,0.3)">
+<div style="font-size:11px;font-weight:700;color:#9C3B2E;line-height:1.4">いま</div>
+</div>
+</div>
+<div style="margin-top:14px;font-family:'Klee One',serif;font-weight:600;font-size:20px;line-height:1.4">大野 達也</div>
+<div style="font-size:12px;color:#6E5E4A">A組</div>
+<div style="font-size:12px;color:#9C3B2E;font-weight:700">幹事</div>
+<p style="margin:4px 0 0;font-family:'Klee One',serif;font-size:14px;line-height:1.6;white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty">40年の​歳月は、​頭髪や​体型に​正直に​表れていますが、​中身は、​いまだに​中学生（悲）​元気な顔で​再会しましょう！</p>
+</div>
+
+<div style="text-align:center">
+<div style="position:relative;margin:0 auto;max-width:180px">
+<img src="assets/img/1b3a71e122.jpg" alt="江田 透さんの卒業アルバムの写真" style="display:block;width:100%;aspect-ratio:5/6;object-fit:cover;border:1px solid #CDBB98">
+<div style="position:absolute;right:-10px;bottom:-14px;text-align:center">
+<img src="assets/img/e752934d85.jpg" alt="江田 透さんの今の写真" style="display:block;width:66px;height:66px;object-fit:cover;border-radius:50%;border:3px solid #FFFDF7;box-shadow:0 2px 6px rgba(58,46,34,0.3)">
+<div style="font-size:11px;font-weight:700;color:#9C3B2E;line-height:1.4">いま</div>
+</div>
+</div>
+<div style="margin-top:14px;font-family:'Klee One',serif;font-weight:600;font-size:20px;line-height:1.4">江田 透</div>
+<div style="font-size:12px;color:#6E5E4A">D組</div>
+<div style="font-size:12px;color:#9C3B2E;font-weight:700">幹事・事務局</div>
+<p style="margin:4px 0 0;font-family:'Klee One',serif;font-size:14px;line-height:1.6;white-space:pre-line;word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty">大和町で​不動産屋を​やってます。​同級生が​よく​立ち寄ってくれます。​みんな​気軽に​覗いてみて！</p>
+</div>
+
+<a href="#bosyu" style="text-decoration:none;color:#3A2E22;text-align:center;display:block">
+<div style="margin:0 auto;max-width:180px;aspect-ratio:5/6;border:2px dashed #A89272;background:#FBF6EA;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px">
+<div style="font-family:'Klee One',serif;font-size:52px;line-height:1;color:#A89272">？</div>
+<div style="font-size:13px;color:#6E5E4A">ここは空席です</div>
+</div>
+<div style="margin-top:14px;font-family:'Klee One',serif;font-weight:600;font-size:20px;line-height:1.4">あなたの席</div>
+<div style="font-size:12px;color:#9C3B2E;font-weight:700">幹事 募集中</div>
+<p style="margin:4px 0 0;font-family:'Klee One',serif;font-size:14px;line-height:1.6;text-decoration:underline">16人目の幹事に​なりませんか →</p>
+</a>
+</div>
+</div>
+<div id="bosyu" style="position:relative;max-width:760px;margin:56px auto 0;background:#FFFEF9;border:1px solid #D8CBAE;padding:34px 36px 30px;transform:rotate(0.6deg);box-shadow:0 3px 10px rgba(58,46,34,0.15)">
+<div style="position:absolute;top:10px;left:18px;width:14px;height:14px;border-radius:50%;background:#2E6DB4;box-shadow:0 2px 2px rgba(0,0,0,0.3)"></div>
+<div style="position:absolute;top:10px;right:18px;width:14px;height:14px;border-radius:50%;background:#C0392B;box-shadow:0 2px 2px rgba(0,0,0,0.3)"></div>
+<div style="text-align:center;font-size:13px;letter-spacing:0.25em;color:#6E5E4A">お知らせ</div>
+<div style="text-align:center;font-family:'Klee One',serif;font-weight:600;font-size:30px;color:#9C3B2E;margin-bottom:14px">幹事、まだまだ募集中！</div>
+<p style="margin:0 0 12px;font-family:'Klee One',serif;font-size:17px">同窓会の準備を、一緒に楽しみませんか。会場さがし、名簿づくり、写真係、案内状の発送など、できることを、できるときに手伝っていただければ十分です。幹事会に毎回出られない方や、岡山を離れている方も大歓迎です。</p>
+<p style="margin:0 0 20px;font-family:'Klee One',serif;font-size:17px">「少しなら手伝えるよ」という方は、名簿登録の「お手伝いいただける方」の欄で教えていただくか、知っている幹事に気軽に声をかけてください。久しぶりの同級生との打ち合わせは、それだけでちょっとした同窓会です。</p>
+<div style="text-align:center"><a href="#meibo" style="display:inline-block;background:#9C3B2E;color:#FFFDF7;text-decoration:none;font-weight:700;padding:12px 28px;border-radius:4px">名簿登録で「手伝える」と伝える</a></div>
+</div>
+</div>
+</section>
+
+<section id="katsudo" style="padding:72px 24px;background:#E9DEC6">
+<div style="max-width:1160px;margin:0 auto">
+<div style="font-size:13px;letter-spacing:0.25em;color:#6E5E4A"><img src="assets/img/007124fe2b.svg" alt="" style="width:12px;height:auto;vertical-align:-1px;margin-right:6px">2時間目　学級活動</div>
+<h2 style="margin:0 0 8px;font-family:'Klee One',serif;font-weight:600;font-size:34px;border-bottom:2px dashed #A89272;display:inline-block;padding-bottom:4px">活動報告</h2>
+<p style="margin:8px 0 40px;color:#6E5E4A">同窓会に向けて、幹事で定期的に集まっています。その様子をアルバムにしました。</p>
+<div style="display:flex;flex-direction:column;gap:48px">
+
+<article id="r2" style="background:#FBF6EA;border:1px solid #CDBB98;padding:28px 32px 32px">
+<div style="display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;margin-bottom:24px">
+<h3 style="margin:0;font-family:'Klee One',serif;font-weight:600;font-size:22px">第2回 幹事会（忘年会）</h3>
+<span style="font-size:14px;color:#6E5E4A">2026年12月30日（水）・有限会社ブルズ・エージェンシー事務所</span>
+</div>
+<figure style="margin:0 auto;background:#FFFDF7;padding:10px 10px 12px;box-shadow:0 3px 10px rgba(58,46,34,0.2);transform:rotate(0.6deg);max-width:820px;width:100%;box-sizing:border-box">
+<img src="assets/img/2e10291b22.jpg" alt="第2回 幹事会（忘年会）の集合写真" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover">
+<figcaption style="margin-top:8px;text-align:center;font-family:'Klee One',serif;font-size:14px">第2回 幹事会（忘年会）にて</figcaption>
+</figure>
+<div style="display:flex;flex-wrap:wrap;gap:28px;justify-content:center;align-items:flex-end;margin-top:32px">
+<div style="width:420px;max-width:100%"><figure style="margin:0 auto;background:#FFFDF7;padding:10px 10px 12px;box-shadow:0 3px 10px rgba(58,46,34,0.2);transform:rotate(-1deg);max-width:420px;width:100%;box-sizing:border-box">
+<img src="assets/img/59ba5bed9a.jpg" alt="忘年会の全員が写った全天球写真" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover">
+<figcaption style="margin-top:8px;text-align:center;font-family:'Klee One',serif;font-size:14px">みんなで、ぐるっと一枚</figcaption>
+</figure></div>
+<div style="width:240px;max-width:100%"><figure style="margin:0 auto;background:#FFFDF7;padding:10px 10px 12px;box-shadow:0 3px 10px rgba(58,46,34,0.2);transform:rotate(1.2deg);width:100%;box-sizing:border-box">
+<video src="assets/video/ab3bb0f83c.mp4" poster="assets/img/4f7b5a445c.jpg" controls muted playsinline loop preload="metadata" style="display:block;width:100%;aspect-ratio:9/16;background:#000;object-fit:cover"></video>
+<figcaption style="margin-top:8px;text-align:center;font-family:'Klee One',serif;font-size:14px">忘年会の様子（早送り）</figcaption>
+</figure></div>
+</div>
+<div id="r2-more" style="margin-top:32px;padding-top:20px;border-top:1px dashed #CDBB98">
+<div style="font-family:'Klee One',serif;font-size:15px;margin-bottom:12px">ほかの写真（10枚）<span style="font-size:12px;color:#6E5E4A;margin-left:10px">タップすると大きく見られます</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="thumb" href="#r2-1" title="みんなでピース！"><img src="assets/img/575ed4817d.jpg" alt="忘年会でポーズをとる幹事たち"></a>
+<a class="thumb" href="#r2-2" title="大野君、撃沈（笑）"><img src="assets/img/656dc20e45.jpg" alt="忘年会で眠ってしまった大野君"></a>
+<a class="thumb" href="#r2-3" title="事務所は満席です"><img src="assets/img/2717f2e8ad.jpg" alt="忘年会の会場の様子"></a>
+<a class="thumb" href="#r2-4" title="にぎやかなテーブル"><img src="assets/img/40dd10532a.jpg" alt="忘年会のテーブルの様子"></a>
+<a class="thumb" href="#r2-5" title="話に花が咲きます"><img src="assets/img/ce9fc8190b.jpg" alt="忘年会で話す幹事たち"></a>
+<a class="thumb" href="#r2-6" title="笑いが止まりません"><img src="assets/img/26ae89409f.jpg" alt="忘年会で笑う幹事たち"></a>
+<a class="thumb" href="#r2-7" title="同級生トークで盛り上がる"><img src="assets/img/b4bb61f508.jpg" alt="忘年会で語り合う幹事たち"></a>
+<a class="thumb" href="#r2-8" title="あちこちで話が弾みます"><img src="assets/img/d5316e2512.jpg" alt="忘年会で話し込む幹事たち"></a>
+<a class="thumb" href="#r2-9" title="夜も更けて…"><img src="assets/img/3119683fb9.jpg" alt="忘年会の終盤の様子"></a>
+<a class="thumb" href="#r2-10" title="玄関には靴がずらり"><img src="assets/img/dc4ac0fce6.jpg" alt="事務所の玄関に並んだ靴"></a>
+</div>
+</div>
+<div class="lb" id="r2-1" role="dialog" aria-label="みんなでピース！"><a class="lb-bg" href="#_" aria-label="閉じる"></a><figure class="lb-fig"><img src="assets/img/7cb9fb5f8e.jpg" alt="忘年会でポーズをとる幹事たち"><figcaption>みんなでピース！<span class="lb-no">1 / 10</span></figcaption></figure><a class="lb-nav lb-prev" href="#r2-10" aria-label="前の写真">‹</a><a class="lb-nav lb-next" href="#r2-2" aria-label="次の写真">›</a><a class="lb-close" href="#_" aria-label="閉じる">×</a></div>
+<div class="lb" id="r2-2" role="dialog" aria-label="大野君、撃沈（笑）"><a class="lb-bg" href="#_" aria-label="閉じる"></a><figure class="lb-fig"><img src="assets/img/ba10e925c8.jpg" alt="忘年会で眠ってしまった大野君"><figcaption>大野君、撃沈（笑）<span class="lb-no">2 / 10</span></figcaption></figure><a class="lb-nav lb-prev" href="#r2-1" aria-label="前の写真">‹</a><a class="lb-nav lb-next" href="#r2-3" aria-label="次の写真">›</a><a class="lb-close" href="#_" aria-label="閉じる">×</a></div>
+<div class="lb" id="r2-3" role="dialog" aria-label="事務所は満席です"><a class="lb-bg" href="#_" aria-label="閉じる"></a><figure class="lb-fig"><img src="assets/img/c94dfc7222.jpg" alt="忘年会の会場の様子"><figcaption>事務所は満席です<span class="lb-no">3 / 10</span></figcaption></figure><a class="lb-nav lb-prev" href="#r2-2" aria-label="前の写真">‹</a><a class="lb-nav lb-next" href="#r2-4" aria-label="次の写真">›</a><a class="lb-close" href="#_" aria-label="閉じる">×</a></div>
+<div class="lb" id="r2-4" role="dialog" aria-label="にぎやかなテーブル"><a class="lb-bg" href="#_" aria-label="閉じる"></a><figure class="lb-fig"><img src="assets/img/fa131d477f.jpg" alt="忘年会のテーブルの様子"><figcaption>にぎやかなテーブル<span class="lb-no">4 / 10</span></figcaption></figure><a class="lb-nav lb-prev" href="#r2-3" aria-label="前の写真">‹</a><a class="lb-nav lb-next" href="#r2-5" aria-label="次の写真">›</a><a class="lb-close" href="#_" aria-label="閉じる">×</a></div>
+<div class="lb" id="r2-5" role="dialog" aria-label="話に花が咲きます"><a class="lb-bg" href="#_" aria-label="閉じる"></a><figure class="lb-fig"><img src="assets/img/f68f13a0a5.jpg" alt="忘年会で話す幹事たち"><figcaption>話に花が咲きます<span class="lb-no">5 / 10</span></figcaption></figure><a class="lb-nav lb-prev" href="#r2-4" aria-label="前の写真">‹</a><a class="lb-nav lb-next" href="#r2-6" aria-label="次の写真">›</a><a class="lb-close" href="#_" aria-label="閉じる">×</a></div>
+<div class="lb" id="r2-6" role="dialog" aria-label="笑いが止まりません"><a class="lb-bg" href="#_" aria-label="閉じる"></a><figure class="lb-fig"><img src="assets/img/a13d9472fe.jpg" alt="忘年会で笑う幹事たち"><figcaption>笑いが止まりません<span class="lb-no">6 / 10</span></figcaption></figure><a class="lb-nav lb-prev" href="#r2-5" aria-label="前の写真">‹</a><a class="lb-nav lb-next" href="#r2-7" aria-label="次の写真">›</a><a class="lb-close" href="#_" aria-label="閉じる">×</a></div>
+<div class="lb" id="r2-7" role="dialog" aria-label="同級生トークで盛り上がる"><a class="lb-bg" href="#_" aria-label="閉じる"></a><figure class="lb-fig"><img src="assets/img/ae73380007.jpg" alt="忘年会で語り合う幹事たち"><figcaption>同級生トークで盛り上がる<span class="lb-no">7 / 10</span></figcaption></figure><a class="lb-nav lb-prev" href="#r2-6" aria-label="前の写真">‹</a><a class="lb-nav lb-next" href="#r2-8" aria-label="次の写真">›</a><a class="lb-close" href="#_" aria-label="閉じる">×</a></div>
+<div class="lb" id="r2-8" role="dialog" aria-label="あちこちで話が弾みます"><a class="lb-bg" href="#_" aria-label="閉じる"></a><figure class="lb-fig"><img src="assets/img/f152d3d88c.jpg" alt="忘年会で話し込む幹事たち"><figcaption>あちこちで話が弾みます<span class="lb-no">8 / 10</span></figcaption></figure><a class="lb-nav lb-prev" href="#r2-7" aria-label="前の写真">‹</a><a class="lb-nav lb-next" href="#r2-9" aria-label="次の写真">›</a><a class="lb-close" href="#_" aria-label="閉じる">×</a></div>
+<div class="lb" id="r2-9" role="dialog" aria-label="夜も更けて…"><a class="lb-bg" href="#_" aria-label="閉じる"></a><figure class="lb-fig"><img src="assets/img/1ec15f31a3.jpg" alt="忘年会の終盤の様子"><figcaption>夜も更けて…<span class="lb-no">9 / 10</span></figcaption></figure><a class="lb-nav lb-prev" href="#r2-8" aria-label="前の写真">‹</a><a class="lb-nav lb-next" href="#r2-10" aria-label="次の写真">›</a><a class="lb-close" href="#_" aria-label="閉じる">×</a></div>
+<div class="lb" id="r2-10" role="dialog" aria-label="玄関には靴がずらり"><a class="lb-bg" href="#_" aria-label="閉じる"></a><figure class="lb-fig"><img src="assets/img/ea5373c01c.jpg" alt="事務所の玄関に並んだ靴"><figcaption>玄関には靴がずらり<span class="lb-no">10 / 10</span></figcaption></figure><a class="lb-nav lb-prev" href="#r2-9" aria-label="前の写真">‹</a><a class="lb-nav lb-next" href="#r2-1" aria-label="次の写真">›</a><a class="lb-close" href="#_" aria-label="閉じる">×</a></div>
+<p style="margin:24px 0 0;font-family:'Klee One',serif;font-size:16px">第2回幹事会は、忘年会を兼ねて開催しました。年の瀬に幹事が集まり、にぎやかな一夜になりました。</p>
+</article>
+
+<article id="r1" style="background:#FBF6EA;border:1px solid #CDBB98;padding:28px 32px 32px">
+<div style="display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;margin-bottom:24px">
+<h3 style="margin:0;font-family:'Klee One',serif;font-weight:600;font-size:22px">第1回 幹事会</h3>
+<span style="font-size:14px;color:#6E5E4A">2026年12月7日（月）・有限会社ブルズ・エージェンシー事務所</span>
+</div>
+<figure style="margin:0 auto;background:#FFFDF7;padding:10px 10px 12px;box-shadow:0 3px 10px rgba(58,46,34,0.2);transform:rotate(-0.6deg);max-width:820px;width:100%;box-sizing:border-box">
+<img src="assets/img/91147921fe.jpg" alt="第1回 幹事会の集合写真" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover">
+<figcaption style="margin-top:8px;text-align:center;font-family:'Klee One',serif;font-size:14px">第1回 幹事会にて</figcaption>
+</figure>
+<div id="r1-more" style="margin-top:32px;padding-top:20px;border-top:1px dashed #CDBB98">
+<div style="font-family:'Klee One',serif;font-size:15px;margin-bottom:12px">ほかの写真（2枚）<span style="font-size:12px;color:#6E5E4A;margin-left:10px">タップすると大きく見られます</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="thumb" href="#r1-1" title="差し入れのパウンドケーキ"><img src="assets/img/15381c6e44.jpg" alt="小椋恭子さんからの差し入れのパウンドケーキ"></a>
+<a class="thumb" href="#r1-2" title="差し入れの焼うどん"><img src="assets/img/81bc25a70b.jpg" alt="小椋恭子さんからの差し入れの焼うどん"></a>
+</div>
+</div>
+<div class="lb" id="r1-1" role="dialog" aria-label="差し入れのパウンドケーキ"><a class="lb-bg" href="#_" aria-label="閉じる"></a><figure class="lb-fig"><img src="assets/img/99ce25e9fc.jpg" alt="小椋恭子さんからの差し入れのパウンドケーキ"><figcaption>差し入れのパウンドケーキ<span class="lb-no">1 / 2</span></figcaption></figure><a class="lb-nav lb-prev" href="#r1-2" aria-label="前の写真">‹</a><a class="lb-nav lb-next" href="#r1-2" aria-label="次の写真">›</a><a class="lb-close" href="#_" aria-label="閉じる">×</a></div>
+<div class="lb" id="r1-2" role="dialog" aria-label="差し入れの焼うどん"><a class="lb-bg" href="#_" aria-label="閉じる"></a><figure class="lb-fig"><img src="assets/img/204b53802d.jpg" alt="小椋恭子さんからの差し入れの焼うどん"><figcaption>差し入れの焼うどん<span class="lb-no">2 / 2</span></figcaption></figure><a class="lb-nav lb-prev" href="#r1-1" aria-label="前の写真">‹</a><a class="lb-nav lb-next" href="#r1-1" aria-label="次の写真">›</a><a class="lb-close" href="#_" aria-label="閉じる">×</a></div>
+<p style="margin:24px 0 0;font-family:'Klee One',serif;font-size:16px">ちょっとした同窓会気分で打ち合わせ。赤磐市で『焼肉大苑』を経営されている小椋恭子さんから、焼うどんとパウンドケーキの差し入れをいただきました！HPの制作、インスタグラムの「岡北中学校第37期同窓会」アカウント作成など、大同窓会の開催に向けて準備中です。</p>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="insta" style="padding:72px 24px">
+<div style="max-width:1160px;margin:0 auto">
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;margin-bottom:28px">
+<div>
+<div style="font-size:13px;letter-spacing:0.25em;color:#6E5E4A"><img src="assets/img/007124fe2b.svg" alt="" style="width:12px;height:auto;vertical-align:-1px;margin-right:6px">3時間目　写真部</div>
+<h2 style="margin:0;font-family:'Klee One',serif;font-weight:600;font-size:34px;border-bottom:2px dashed #A89272;display:inline-block;padding-bottom:4px">Instagram</h2>
+<p style="margin:8px 0 0;color:#6E5E4A">準備の様子や思い出の写真を発信しています。<br><span style="overflow-wrap:anywhere">@kohokujuniorhighschool37th</span></p>
+</div>
+<div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:24px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:12px">
+<img src="assets/img/7e40bc6251.png" alt="Instagramアカウント @kohokujuniorhighschool37th のQRコード" style="height:160px;width:auto;background:#FFFFFF;border:1px solid #CDBB98;border-radius:8px">
+<a href="https://www.instagram.com/kohokujuniorhighschool37th/" style="background:#9C3B2E;color:#FFFDF7;text-decoration:none;padding:10px 16px;border-radius:4px;font-weight:700;font-size:14px;white-space:nowrap">Instagramでフォローする</a>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:12px">
+<img src="assets/img/87ba0a81af.png" alt="LINEグループのQRコード" style="height:160px;width:auto;background:#FFFFFF;border:1px solid #CDBB98;border-radius:8px;padding:6px;box-sizing:border-box">
+<a href="https://line.me/R/ti/g/_hLpTE_Ddf" target="_blank" rel="noopener" style="background:#06C755;color:#FFFDF7;text-decoration:none;padding:10px 16px;border-radius:4px;font-weight:700;font-size:14px;white-space:nowrap">LINEグループに参加する</a>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:12px">
+<img src="assets/img/786a9a7889.png" alt="WhatsAppグループのQRコード" style="height:160px;width:auto;background:#FFFFFF;border:1px solid #CDBB98;border-radius:8px;padding:6px;box-sizing:border-box">
+<a href="https://chat.whatsapp.com/FoAZ78MqRmwKKvYa21v5jk" target="_blank" rel="noopener" style="background:#25A35A;color:#FFFDF7;text-decoration:none;padding:10px 16px;border-radius:4px;font-weight:700;font-size:14px;white-space:nowrap">WhatsAppグループに参加する</a>
+</div>
+</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px">
+
+<a href="https://www.instagram.com/kohokujuniorhighschool37th/" target="_blank" rel="noopener" style="display:block"><img src="assets/img/f39922321a.jpg" alt="第2回 幹事会（忘年会）" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover"></a>
+
+<a href="https://www.instagram.com/kohokujuniorhighschool37th/" target="_blank" rel="noopener" style="display:block"><img src="assets/img/06821cdb77.jpg" alt="忘年会の全天球写真" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover"></a>
+
+<a href="https://www.instagram.com/kohokujuniorhighschool37th/" target="_blank" rel="noopener" style="display:block"><img src="assets/img/8926e57ff6.jpg" alt="忘年会でピース" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover"></a>
+
+<a href="https://www.instagram.com/kohokujuniorhighschool37th/" target="_blank" rel="noopener" style="display:block"><img src="assets/img/26e71dc70d.jpg" alt="岡北中学校" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover"></a>
+
+<a href="https://www.instagram.com/kohokujuniorhighschool37th/" target="_blank" rel="noopener" style="display:block"><img src="assets/img/3ea15262e3.jpg" alt="第1回 幹事会" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover"></a>
+
+<a href="https://www.instagram.com/kohokujuniorhighschool37th/" target="_blank" rel="noopener" style="display:block"><img src="assets/img/b792d6cfab.jpg" alt="差し入れのパウンドケーキ" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover"></a>
+
+</div>
+</div>
+</section>
+
+<section id="meibo" style="padding:72px 24px;background:#E9DEC6">
+<div style="max-width:720px;margin:0 auto">
+<div style="font-size:13px;letter-spacing:0.25em;color:#6E5E4A"><img src="assets/img/007124fe2b.svg" alt="" style="width:12px;height:auto;vertical-align:-1px;margin-right:6px">4時間目　出欠確認</div>
+<h2 style="margin:0 0 8px;font-family:'Klee One',serif;font-weight:600;font-size:34px;border-bottom:2px dashed #A89272;display:inline-block;padding-bottom:4px">名簿登録</h2>
+<p style="margin:8px 0 24px;color:#6E5E4A">同窓会のご案内をお送りするため、連絡先のご登録をお願いします（約3分）。ご登録内容は同窓会の連絡にのみ使用し、幹事以外が閲覧することはありません。</p>
+<div style="background:#FFFDF7;border:1px solid #CDBB98;padding:22px 26px;margin-bottom:28px">
+<div style="display:flex;align-items:center;gap:8px;font-family:'Klee One',serif;font-weight:600;font-size:20px;margin-bottom:8px"><img src="assets/img/007124fe2b.svg" alt="" style="width:14px;height:auto">安心してご登録いただくために</div>
+<p style="margin:0 0 12px;font-size:15px">このページは、岡北中37期の同窓会幹事15名で運営しています（顔ぶれは<a href="#kanji">幹事紹介</a>をご覧ください）。「本当に同窓会の案内なの？」と気になる方は、知っている幹事に直接たずねるか、事務局（有限会社ブルズ・エージェンシー内　担当：江田　TEL 086-235-1717）までお電話ください。</p>
+<ul style="margin:0;padding-left:1.3em;font-size:15px;display:flex;flex-direction:column;gap:4px">
+<li>ご登録いただいた情報は、同窓会のご連絡にだけ使います。業者に渡したり、ほかの目的に使ったりすることはありません。</li>
+<li>入力が必要なのは、お名前とメールアドレスだけです。住所や電話番号は書かなくてもかまいません。</li>
+<li>登録内容の訂正や削除は、いつでも事務局で受け付けます。</li>
+<li><strong style="color:#9C3B2E">幹事が電話やメール、SNSで会費の振込をお願いすることはありません。</strong>お支払いは、正式な案内状でのみお知らせします。</li>
+<li>ネットでの入力に抵抗がある方は、お電話や幹事への口頭でのご連絡でも大丈夫です。</li>
+</ul>
+</div>
+<div style="background:#2F4F7A;color:#F4F1E6;padding:14px 28px;display:flex;justify-content:space-between;align-items:baseline;font-family:'Klee One',serif">
+<span style="font-size:24px;font-weight:600;letter-spacing:0.3em">出席簿</span><span style="font-size:15px">第37期　A組〜H組</span>
+</div>
+<div style="background:#FFFFFF;border:1px solid #CDBB98;border-top:0;padding:36px 24px 32px;text-align:center">
+<p style="margin:0 0 20px;font-family:'Klee One',serif;font-size:18px">下のボタンを押すと、入力画面が開きます。</p>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSf81_KNIVuazB3B8VBUwW2OzO_uGVaY0Pf0fMd8bG01-7joQA/viewform" target="_blank" rel="noopener" style="display:inline-block;background:#9C3B2E;color:#FFFDF7;text-decoration:none;font-weight:700;font-size:20px;padding:18px 40px;border-radius:4px">フォームを開く</a>
+<p style="margin:18px 0 0;font-size:14px;color:#6E5E4A">Googleフォームが新しい画面で開きます。</p>
+</div>
+</div>
+</section>
+
+<section id="news" style="padding:72px 24px">
+<div style="max-width:720px;margin:0 auto">
+<div style="font-size:13px;letter-spacing:0.25em;color:#6E5E4A"><img src="assets/img/007124fe2b.svg" alt="" style="width:12px;height:auto;vertical-align:-1px;margin-right:6px">帰りの会　連絡事項</div>
+<h2 style="margin:0 0 24px;font-family:'Klee One',serif;font-weight:600;font-size:34px;border-bottom:2px dashed #A89272;display:inline-block;padding-bottom:4px">お知らせ</h2>
+<div style="display:flex;flex-wrap:wrap;gap:4px 24px;padding:16px 0;border-top:1px solid #CDBB98;border-bottom:1px solid #CDBB98">
+<span style="color:#6E5E4A;font-size:14px">2026.12.31</span><span style="font-family:'Klee One',serif;font-size:16px">同窓会HPを開設しました。名簿登録を受け付けています。</span>
+</div>
+</div>
+</section>
+
+<section id="contact" style="padding:72px 24px;background:#2E4A3B;color:#F4F1E6">
+<div style="max-width:720px;margin:0 auto">
+<div style="font-size:13px;letter-spacing:0.25em;color:#F2DC8B">職員室</div>
+<h2 style="margin:0 0 16px;font-family:'Klee One',serif;font-weight:600;font-size:34px">お問い合わせ</h2>
+<p style="margin:0;font-family:'Klee One',serif;font-size:17px">同窓会事務局<br>住所：岡山市北区大和町1-9-20<br>有限会社ブルズ・エージェンシー内　担当：江田<br>TEL：086-235-1717　メール：<a href="mailto:kouhoku37dousoukai@gmail.com" style="color:#F2DC8B;overflow-wrap:anywhere">kouhoku37dousoukai@gmail.com</a><br>Instagram：<a href="https://www.instagram.com/kohokujuniorhighschool37th/" style="color:#F2DC8B;overflow-wrap:anywhere">@kohokujuniorhighschool37th</a>（DMでも受け付けます）<br>LINE：<a href="https://line.me/R/ti/g/_hLpTE_Ddf" target="_blank" rel="noopener" style="color:#F2DC8B">同窓会グループに参加する</a><br>WhatsApp：<a href="https://chat.whatsapp.com/FoAZ78MqRmwKKvYa21v5jk" target="_blank" rel="noopener" style="color:#F2DC8B">同窓会グループに参加する</a></p>
+<p style="margin:16px 0 0;font-size:13px;color:#D8D3C2">掲載写真の取り下げをご希望の方は、上記までご連絡ください。</p>
+</div>
+</section>
+
+<footer style="position:relative;overflow:hidden;background:#5E4128;color:#F1E8D4;padding:32px 24px;text-align:center;font-family:'Klee One',serif;display:flex;flex-direction:column;align-items:center;gap:8px">
+<img src="assets/img/5f23686a2c.svg" alt="" style="position:absolute;bottom:-40px;left:-30px;width:260px;height:auto;transform:rotate(180deg) scaleX(-1);opacity:0.9;pointer-events:none">
+<img src="assets/img/5f23686a2c.svg" alt="" style="position:absolute;top:-30px;right:-30px;width:240px;height:auto;opacity:0.9;pointer-events:none">
+<img src="assets/img/c1da8906de.png" alt="" style="width:52px;height:auto;filter:invert(1);mix-blend-mode:screen;opacity:0.85">
+<div style="font-size:15px;letter-spacing:0.3em;color:#F2DC8B">キーンコーン　カーンコーン</div>
+<div style="font-size:14px">下校の時間です。また桜の下で会いましょう。</div>
+<div style="font-size:13px;color:#D8CBAE">岡山市立岡北中学校 第37期 同窓会事務局</div>
+</footer>
+</div>
+
+</body>
+</html>

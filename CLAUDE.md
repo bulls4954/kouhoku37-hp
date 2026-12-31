@@ -10,7 +10,7 @@
 - GitHub リポジトリに置き、**GitHub Pages**（main ブランチのルート）で公開する。江田さんは GitHub アカウントを持っている。
 - 公開URLを **Googleサイトの「ページ全体の埋め込み」** で表示している（設定済み。更新は自動で反映される）。
   - 公開URL：https://bulls4954.github.io/kouhoku37-hp/ ／ 案内用のGoogleサイト：https://sites.google.com/view/kouhoku37
-  - 外部リンクは必ず `target="_blank" rel="noopener"` を付ける（Googleサイトの枠の中で開くと表示されないことがあるため）。
+  - 外部リンクは必ず `target="_blank" rel="noopener"` を付ける（Googleサイトの枠の中で開くと表示されないことがあるため。フォームの予備リンクだけは例外）。
 - 更新の流れ：依頼を受ける → `index.html` / `assets/` を編集 → ブラウザで表示確認（パソコン幅 1280px とスマホ幅 390px） → commit → push（GitHub Pages が自動で反映） → 反映を確認して江田さんに報告。
 
 ## ページ構成（index.html の上から順）
@@ -51,6 +51,7 @@
 - 表示順は Instagram → LINE → WhatsApp。LINE・WhatsApp は誰でも参加できる招待リンクである点は江田さんに伝え済み。
 - 名簿登録 Googleフォーム：https://forms.gle/SQT97jNRAUzpwF138 （2026年12月31日に作り直したフォーム。埋め込み用の正式URLは https://docs.google.com/forms/d/e/1FAIpQLSf81_KNIVuazB3B8VBUwW2OzO_uGVaY0Pf0fMd8bG01-7joQA/viewform ）
   - 名簿登録は「フォームを開く」ボタン（正式URLを新しいタブで開く）。以前は iframe の埋め込みだったが、ログイン画面が出たため2026年12月31日に変更した。
+  - LINEの中の画面で開けないことがあるとの報告があり、ボタンのURLに `?openExternalBrowser=1`（LINEから普段のブラウザで開かせる指定）を付け、予備として「この画面の中でフォームを開く」（`?embedded=true`、新しいタブにしない）を置いた。LINEで配るときのURLは https://sites.google.com/view/kouhoku37?openExternalBrowser=1
   - ログイン画面の原因はフォームの「回答を1回に制限する」がオンだったこと。同日オフにしてもらい、解消を確認済み（埋め込み用URLのエラーも解消したが、ボタンのままにしている）。
   - フォームの確認は文字だけでなく必ず画面の画像で行い、入力できるかも試す（www.gstatic.com に接続できないと、ログインの案内が出ずに見落とす）。送信はしない。
   - 必須は名前とメールアドレス（2026年12月31日確認）。「3年時のクラス」（A〜Hから1つ選ぶ形、任意）あり。フォームの項目が変わったら、`#meibo` の「必ず入力していただくのは…」と `#bosyu` の「お手伝いいただける方」の欄の案内も合わせて直す。
